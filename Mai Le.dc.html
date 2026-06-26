@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Lora:ital,wght@0,500;0,600;1,500;1,600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Be+Vietnam+Pro:wght@300;400;500;600;700&amp;display=swap&amp;subset=vietnamese" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; }
+  ::selection { background: rgba(123,34,48,.22); }
+</style>
+</helmet>
+<template id="__bundler_thumbnail">
+    <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 100% at 50% 28%,#6E1F2A,#3E1119);">
+      <div style="width:40%;height:40%;display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(199,160,82,.6);border-radius:6px;">
+        <span style="font-family:'Cormorant Garamond',serif;font-size:64px;font-weight:600;color:#E7C77E;">ML</span>
+      </div>
+    </div>
+  </template>
+  <div data-root="" style="--accent: {{ accent }}; --num-display: {{ numDisplay }}; --display-font: {{ displayFont }}; background:#F4EADA; color:#2A1714; font-family:'Be Vietnam Pro',system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; position:relative;">
+
+  <!-- NAV -->
+  <header style="position:sticky; top:0; z-index:50; backdrop-filter:saturate(140%) blur(10px); background:rgba(244,234,218,.85); border-bottom:1px solid rgba(42,23,20,.08);">
+    <div style="max-width:1200px; margin:0 auto; padding:16px 32px; display:flex; align-items:center; justify-content:space-between; gap:24px;">
+      <a href="#top" style="display:flex; flex-direction:column; line-height:1; text-decoration:none; color:inherit;">
+        <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:25px; font-weight:600; letter-spacing:.5px;">Lê Thanh Mai</span>
+        <span style="font-size:9.5px; letter-spacing:3.5px; color:#897866; margin-top:5px; text-transform:uppercase;">Coach Mai Lê · Executive Leadership Coach</span>
+      </a>
+      <nav style="display:flex; align-items:center; gap:30px;">
+        <a href="#about" style="font-size:13.5px; color:#5A4D40; text-decoration:none; letter-spacing:.3px;">Về tôi</a>
+        <a href="#services" style="font-size:13.5px; color:#5A4D40; text-decoration:none; letter-spacing:.3px;">Đồng hành</a>
+        <a href="#program" style="font-size:13.5px; color:#5A4D40; text-decoration:none; letter-spacing:.3px;">Chương trình</a>
+        <a href="#book" style="font-size:13.5px; color:#5A4D40; text-decoration:none; letter-spacing:.3px;">Sách</a>
+        <a href="#contact" style="display:inline-flex; align-items:center; padding:11px 22px; background:var(--accent,#A8392B); color:#FBF3E7; font-size:13px; font-weight:500; letter-spacing:.4px; border-radius:2px; text-decoration:none;">Đặt lịch trao đổi</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" data-screen-label="Hero" style="position:relative; max-width:1200px; margin:0 auto; padding:84px 32px 72px; display:grid; grid-template-columns:1.05fr .95fr; gap:60px; align-items:center;">
+    <div data-reveal="">
+      <div style="display:flex; align-items:center; gap:14px; margin-bottom:28px;">
+        <span style="width:42px; height:1px; background:var(--accent,#A8392B); display:inline-block;"></span>
+        <span style="font-size:11px; letter-spacing:3px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:500;">Executive Leadership Coach · Trainer · Author</span>
+      </div>
+      <h1 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:clamp(29px,3.7vw,43px); line-height:1.16; letter-spacing:-.2px; margin:0 0 26px; color:#2A1714; text-wrap:balance;">
+        <span style="white-space:nowrap;">Khai mở năng lực lãnh đạo</span><br>để tổ chức phát triển<br><span style="font-style:italic; font-weight:500; color:var(--accent,#A8392B);">bền vững.</span>
+      </h1>
+      <p style="font-size:17px; line-height:1.78; color:#4A3F34; max-width:528px; margin:0 0 30px;">
+        Tôi là <strong style="font-weight:600; color:#2A1714;">Lê Thanh Mai</strong>. Sau gần 40 năm trong ngành tài chính – ngân hàng và hơn 22 năm ở vai trò Giám đốc Chi nhánh, tôi đồng hành cùng các nhà lãnh đạo, quản lý và nhân sự tiềm năng — để khai mở năng lực lãnh đạo, phát triển con người và dẫn dắt tổ chức một cách vững vàng.
+      </p>
+      <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:26px;">
+        <a href="#contact" style="display:inline-flex; align-items:center; padding:15px 30px; background:var(--accent,#A8392B); color:#FBF3E7; font-size:14.5px; font-weight:500; letter-spacing:.4px; border-radius:2px; text-decoration:none; box-shadow:0 12px 30px -12px rgba(123,34,48,.6);">Đặt lịch trao đổi</a>
+        <a href="#about" style="display:inline-flex; align-items:center; gap:9px; padding:15px 8px; color:#2A1714; font-size:14.5px; font-weight:500; letter-spacing:.3px; text-decoration:none; border-bottom:1px solid rgba(42,23,20,.28);">Khám phá hành trình của tôi →</a>
+      </div>
+      <div style="display:flex; align-items:center; gap:18px; flex-wrap:wrap; font-size:12px; letter-spacing:.4px; color:#897866;">
+        <span style="display:inline-flex; align-items:center; gap:7px;"><span style="width:5px;height:5px;border-radius:50%;background:var(--accent,#A8392B);"></span>ICF Certified Coach</span>
+        <span style="display:inline-flex; align-items:center; gap:7px;"><span style="width:5px;height:5px;border-radius:50%;background:var(--accent,#A8392B);"></span>Lãnh đạo tiêu biểu hệ thống VietinBank</span>
+      </div>
+    </div>
+
+    <div data-reveal="" style="position:relative;">
+      <div style="background:radial-gradient(120% 100% at 50% 28%, #6E1F2A, #43121A); border-radius:6px; padding:20px; box-shadow:0 34px 80px -34px rgba(40,10,16,.7);">
+        <img src="assets/portrait-1.jpg" alt="Lê Thanh Mai" style="display:block; width:100%; aspect-ratio:4/5; object-fit:cover; object-position:50% 18%; border-radius:3px; border:1px solid rgba(199,160,82,.55);">
+      </div>
+      <div style="position:absolute; left:-26px; bottom:36px; background:#FBF3E7; padding:18px 24px; border-radius:3px; box-shadow:0 18px 44px -18px rgba(40,10,16,.45); border:1px solid rgba(199,160,82,.55);">
+        <div style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:36px; font-weight:600; line-height:1; color:var(--accent,#A8392B);">22<span style="font-size:18px;">+ năm</span></div>
+        <div style="font-size:11px; letter-spacing:1.4px; color:#897866; margin-top:6px; text-transform:uppercase;">vai trò Giám đốc Chi nhánh</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES BAND -->
+  <sc-if value="{{ showValuesBand }}" hint-placeholder-val="{{ true }}">
+  <div style="background:#4E1620; color:#ECD8BF;">
+    <div style="max-width:1200px; margin:0 auto; padding:26px 32px; display:flex; align-items:center; justify-content:center; gap:clamp(16px,4vw,52px); flex-wrap:wrap;">
+      <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:19px; letter-spacing:.5px;">Yêu thương</span>
+      <span style="width:5px; height:5px; border-radius:50%; background:#C7A052;"></span>
+      <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:19px; letter-spacing:.5px;">Truyền cảm hứng</span>
+      <span style="width:5px; height:5px; border-radius:50%; background:#C7A052;"></span>
+      <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:19px; letter-spacing:.5px;">Trao giá trị</span>
+      <span style="width:5px; height:5px; border-radius:50%; background:#C7A052;"></span>
+      <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:19px; letter-spacing:.5px;">Học tập suốt đời</span>
+    </div>
+  </div>
+  </sc-if>
+
+  <!-- ABOUT -->
+  <section id="about" data-screen-label="Tôi là ai" style="max-width:1200px; margin:0 auto; padding:106px 32px; display:grid; grid-template-columns:.85fr 1.15fr; gap:70px; align-items:start;">
+    <div data-reveal="" style="position:relative;">
+      <img src="assets/portrait-2-web.jpg" alt="Lê Thanh Mai" style="display:block; width:100%; aspect-ratio:3/4; object-fit:cover; object-position:50% 22%; border-radius:4px; border:1px solid rgba(199,160,82,.5); box-shadow:0 26px 58px -28px rgba(40,10,16,.5);">
+      <div style="margin-top:22px; padding-left:20px; border-left:2px solid var(--accent,#A8392B);">
+        <p style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:21px; line-height:1.4; color:#3A241F; margin:0;">"Lãnh đạo không phải một vị trí hay danh hiệu, mà là hành trình phát triển không ngừng để dẫn dắt con người."</p>
+      </div>
+    </div>
+    <div data-reveal="">
+      <div style="font-size:11px; letter-spacing:3px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:500; margin-bottom:18px; display:flex; align-items:center; gap:12px;"><span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:15px; letter-spacing:0; display:var(--num-display,block);">01 —</span> Tôi là ai</div>
+      <h2 style="font-family: var(--display-font,'Cormorant Garamond'),serif; font-weight: 500; font-size: clamp(30px,3.6vw,44px); line-height: 1.14; letter-spacing: -.4px; text-wrap: balance; margin: 0 0 30px; color: #2A1714; width: 634px; height: 194px">Từ người dẫn dắt một chi nhánh ngân hàng đến người đồng hành cùng các nhà lãnh đạo</h2>
+      <div style="font-size:16px; line-height:1.85; color:#4A3F34; display:flex; flex-direction:column; gap:20px;">
+        <p style="margin:0;">Hơn hai thập kỷ trước, tôi lần đầu nhận vai trò lãnh đạo trong một môi trường hoàn toàn xa lạ — không nhiều kinh nghiệm, không người dẫn dắt, chỉ có áp lực và những mục tiêu phải đạt. Tôi học được một điều mà không sách vở nào dạy: làm việc cật lực mà thiếu chiến lược chỉ khiến mình kiệt sức, và lãnh đạo không phải là tự gánh tất cả, mà là phát triển con người.</p>
+        
+        <p style="margin:0;">Trên hành trình lãnh đạo, tôi đã góp phần xây dựng những chi nhánh vững mạnh, phát triển đội ngũ kế thừa và dẫn dắt nhiều cán bộ trưởng thành trong vai trò quản lý, lãnh đạo. Tôi từng được vinh danh là lãnh đạo tiêu biểu của hệ thống VietinBank, nhưng điều khiến tôi tự hào nhất luôn là những con người đã lớn lên bên cạnh mình.<br></p><p style="margin:0;">Hôm nay, với vai trò Executive Leadership Coach, Trainer và tác giả sách, tôi mang theo tất cả những gì mình đã thật sự sống qua. Là ICF Certified Coach, tôi kết hợp phương pháp quốc tế với sự thấu hiểu sâu sắc về tổ chức Việt Nam — để đồng hành cùng các nhà lãnh đạo bằng bản lĩnh, sự thấu cảm và yêu thương.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO I HELP -->
+  <section style="background:#ECDDC4;">
+  <div data-screen-label="Tôi giúp ai" style="max-width:1200px; margin:0 auto; padding:102px 32px;">
+    <div data-reveal="" style="max-width:700px; margin-bottom:52px;">
+      <div style="font-size:11px; letter-spacing:3px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:500; margin-bottom:18px; display:flex; align-items:center; gap:12px;"><span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:15px; letter-spacing:0; display:var(--num-display,block);">02 —</span> Tôi đồng hành cùng ai</div>
+      <h2 style="font-family: var(--display-font,'Cormorant Garamond'),serif; font-weight: 500; font-size: clamp(30px,3.6vw,44px); line-height: 1.14; letter-spacing: -.4px; text-wrap: balance; margin: 0; color: #2A1714; width: 1085px; height: 102px">Những người đang trên hành trình trở thành nhà lãnh đạo trọn vẹn hơn</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:rgba(42,23,20,.12); border:1px solid rgba(42,23,20,.12);">
+      <sc-for list="{{ audiences }}" as="a" hint-placeholder-count="5">
+        <div data-reveal="" style="background:#F6ECD8; padding:36px 32px; min-height:206px; display:flex; flex-direction:column;">
+          <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:26px; color:var(--accent,#A8392B); line-height:1;">{{ a.num }}</span>
+          <h3 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:23px; margin:20px 0 12px; color:#2A1714; letter-spacing:-.2px; line-height:1.2;">{{ a.title }}</h3>
+          <p style="font-size:14.5px; line-height:1.7; color:#5A4D40; margin:0;">{{ a.desc }}</p>
+        </div>
+      </sc-for>
+      <div style="background:#F6ECD8; padding:36px 32px; display:flex; align-items:center; min-height:206px;">
+        <p style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:20px; line-height:1.45; color:#3A241F; margin:0;">Nếu bạn đang ở một ngã rẽ của sự nghiệp và muốn dẫn dắt sâu sắc hơn — chúng ta nên trò chuyện.</p>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" data-screen-label="Tôi giúp bằng cách nào" style="max-width:1200px; margin:0 auto; padding:106px 32px;">
+    <div data-reveal="" style="max-width:700px; margin-bottom:56px;">
+      <div style="font-size:11px; letter-spacing:3px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:500; margin-bottom:18px; display:flex; align-items:center; gap:12px;"><span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:15px; letter-spacing:0; display:var(--num-display,block);">03 —</span> Tôi giúp bằng cách nào</div>
+      <h2 style="font-family: var(--display-font,'Cormorant Garamond'),serif; font-weight: 500; font-size: clamp(30px,3.6vw,44px); line-height: 1.14; letter-spacing: -.4px; text-wrap: balance; margin: 0; color: #2A1714; width: 1079px; height: 99px">Những hình thức đồng hành được thiết kế quanh con người, không quanh khuôn mẫu</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px;">
+      <sc-for list="{{ services }}" as="s" hint-placeholder-count="3">
+        <div data-reveal="" style="padding:42px 36px 40px; border:1px solid rgba(42,23,20,.13); border-radius:3px; background:#FBF5EA; display:flex; flex-direction:column;">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:24px;">
+            <span style="font-size:11px; letter-spacing:2px; color:var(--accent,#A8392B); font-weight:600; display:var(--num-display,block);">{{ s.num }}</span>
+            <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:16px; color:#897866; letter-spacing:.3px;">{{ s.scope }}</span>
+          </div>
+          <h3 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:27px; margin:0 0 16px; color:#2A1714; line-height:1.18; letter-spacing:-.2px;">{{ s.title }}</h3>
+          <div style="width:34px; height:2px; background:#C7A052; margin-bottom:20px;"></div>
+          <p style="font-size:15px; line-height:1.78; color:#5A4D40; margin:0;">{{ s.desc }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- DIFFERENTIATORS (dark) -->
+  <section style="background:#4E1620; color:#ECD8BF;">
+  <div data-screen-label="Giá trị khác biệt" style="max-width:1200px; margin:0 auto; padding:108px 32px;">
+    <div data-reveal="" style="max-width:740px; margin-bottom:56px;">
+      <div style="font-size:11px; letter-spacing:3px; color:#C7A052; text-transform:uppercase; font-weight:500; margin-bottom:18px; display:flex; align-items:center; gap:12px;"><span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:15px; letter-spacing:0; color:#C7A052; display:var(--num-display,block);">04 —</span> Điều làm nên sự khác biệt</div>
+      <h2 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:500; font-size:clamp(30px,3.6vw,46px); line-height:1.14; letter-spacing:-.4px; text-wrap:balance; margin:0; color:#FBEFDC;">Không phải lý thuyết.&nbsp;<div>Là những gì tôi đã thật sự sống qua.</div></h2>
+    </div>
+    <div style="display:flex; flex-direction:column;">
+      <sc-for list="{{ diffs }}" as="d" hint-placeholder-count="5">
+        <div data-reveal="" style="display:grid; grid-template-columns:64px 1fr; gap:28px; padding:30px 0; border-top:1px solid rgba(236,216,191,.18); align-items:baseline;">
+          <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:34px; color:#C7A052; line-height:1;">{{ d.num }}</span>
+          <div style="display:grid; grid-template-columns:1.1fr 1.2fr; gap:32px; align-items:baseline;">
+            <h3 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:500; font-size:24px; margin:0; color:#FBEFDC; line-height:1.25; letter-spacing:-.2px;">{{ d.title }}</h3>
+            <p style="font-size:15px; line-height:1.75; color:#CDB196; margin:0;">{{ d.desc }}</p>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section data-screen-label="Hành trình chuyển hóa" style="max-width:1200px; margin:0 auto; padding:108px 32px;">
+    <div data-reveal="" style="text-align:center; max-width:640px; margin:0 auto 64px;">
+      <div style="font-size:11px; letter-spacing:3px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:500; margin-bottom:18px;">05 — Hành trình chuyển hóa</div>
+      <h2 style="font-family: var(--display-font,'Cormorant Garamond'),serif; font-weight: 500; font-size: clamp(30px,3.6vw,46px); line-height: 1.12; letter-spacing: -.4px; text-wrap: balance; margin: 0; color: #2A1714; width: 696px; height: 54px">Năm bước để dẫn dắt từ bên trong</h2>
+    </div>
+    <div style="position:relative; display:grid; grid-template-columns:repeat(5,1fr); gap:18px;">
+      <div style="position:absolute; top:27px; left:9%; right:9%; height:1px; background:linear-gradient(90deg,transparent,rgba(168,57,43,.5),transparent);"></div>
+      <sc-for list="{{ steps }}" as="st" hint-placeholder-count="5">
+        <div data-reveal="" style="position:relative; text-align:center; display:flex; flex-direction:column; align-items:center;">
+          <div style="width:56px; height:56px; border-radius:50%; background:#F4EADA; border:1.5px solid var(--accent,#A8392B); color:var(--accent,#A8392B); display:flex; align-items:center; justify-content:center; font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:24px; font-weight:600; z-index:1;">{{ st.num }}</div>
+          <h3 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:22px; margin:22px 0 10px; color:#2A1714;">{{ st.title }}</h3>
+          <p style="font-size:13.5px; line-height:1.65; color:#5A4D40; margin:0; max-width:190px;">{{ st.desc }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div style="display:flex; align-items:center; justify-content:center; gap:18px; padding:8px 32px;">
+    <span style="width:60px; height:1px; background:rgba(168,57,43,.4);"></span>
+    <span style="color:#C7A052; font-size:13px;">✦</span>
+    <span style="width:60px; height:1px; background:rgba(168,57,43,.4);"></span>
+  </div>
+
+  <!-- FEATURED PROGRAM -->
+  <section id="program" style="background:#ECDDC4;">
+  <div data-screen-label="Chương trình tiêu biểu" style="max-width:1200px; margin:0 auto; padding:102px 32px;">
+    <div data-reveal="" style="text-align:center; max-width:760px; margin:0 auto 18px;">
+      <div style="font-size:11px; letter-spacing:3px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:500; margin-bottom:20px;">06 — Chương trình huấn luyện 1:1 tiêu biểu</div>
+      <h2 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:clamp(38px,5vw,60px); line-height:1.05; letter-spacing:-.5px; margin:0 0 14px; color:#2A1714;">LÃNH ĐẠO BỨT PHÁ</h2>
+      <p style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:23px; color:var(--accent,#A8392B); margin:0 0 22px; letter-spacing:.5px;">Khai mở · Dẫn dắt · Kiến tạo</p>
+      <p style="font-size:16px; line-height:1.8; color:#4A3F34; margin:0 auto; max-width:660px;">Hành trình 6–12 tháng đồng hành 1:1 dành cho cán bộ quản lý và lãnh đạo cấp trung trong ngành tài chính – ngân hàng — giúp khai phá tiềm năng bên trong, dẫn dắt đội ngũ hiệu quả và kiến tạo tổ chức bền vững.</p>
+    </div>
+    <div data-reveal="" style="display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; margin:34px 0 54px;">
+      <span style="padding:9px 18px; background:#FBF5EA; border:1px solid rgba(42,23,20,.13); border-radius:40px; font-size:12.5px; color:#3A241F; letter-spacing:.3px;">70% Coaching · 30% Mentoring</span>
+      <span style="padding:9px 18px; background:#FBF5EA; border:1px solid rgba(42,23,20,.13); border-radius:40px; font-size:12.5px; color:#3A241F; letter-spacing:.3px;">12 buổi 1:1 cá nhân hóa</span>
+      <span style="padding:9px 18px; background:#FBF5EA; border:1px solid rgba(42,23,20,.13); border-radius:40px; font-size:12.5px; color:#3A241F; letter-spacing:.3px;">Lộ trình 6–12 tháng</span>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px;">
+      <sc-for list="{{ phases }}" as="ph" hint-placeholder-count="3">
+        <div data-reveal="" style="background:#FBF5EA; border:1px solid rgba(42,23,20,.1); border-radius:4px; padding:34px 30px; display:flex; flex-direction:column;">
+          <span style="font-size:11px; letter-spacing:2.5px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:600;">{{ ph.label }}</span>
+          <h3 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:25px; margin:14px 0 16px; color:#2A1714; line-height:1.18; letter-spacing:-.2px;">{{ ph.title }}</h3>
+          <div style="font-size:13.5px; line-height:1.5; color:var(--accent,#A8392B); font-weight:500; letter-spacing:.2px; padding-bottom:18px; margin-bottom:20px; border-bottom:1px solid rgba(42,23,20,.1);">{{ ph.sub }}</div>
+          <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:11px;">
+            <sc-for list="{{ ph.modules }}" as="m" hint-placeholder-count="4">
+              <li style="display:flex; gap:11px; align-items:baseline; font-size:14px; line-height:1.5; color:#3A241F;"><span style="color:#C7A052; font-size:10px; transform:translateY(-1px);">●</span><span>{{ m }}</span></li>
+            </sc-for>
+          </ul>
+        </div>
+      </sc-for>
+    </div>
+    <div data-reveal="" style="margin-top:26px;">
+      <div style="text-align:center; font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:var(--accent,#A8392B); font-weight:600; margin-bottom:18px;">Kết quả sau hành trình</div>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:20px;">
+        <div style="background:#FBF5EA; border:1px solid rgba(42,23,20,.1); border-radius:4px; padding:22px 24px; text-align:center; font-size:14px; color:#3A241F; line-height:1.6;">Hiểu rõ bản thân &amp; phong cách lãnh đạo</div>
+        <div style="background:#FBF5EA; border:1px solid rgba(42,23,20,.1); border-radius:4px; padding:22px 24px; text-align:center; font-size:14px; color:#3A241F; line-height:1.6;">Dẫn dắt đội ngũ hiệu quả, nâng cao hiệu suất</div>
+        <div style="background:#FBF5EA; border:1px solid rgba(42,23,20,.1); border-radius:4px; padding:22px 24px; text-align:center; font-size:14px; color:#3A241F; line-height:1.6;">Tư duy chiến lược, kiến tạo tổ chức bền vững</div>
+      </div>
+    </div>
+    <div data-reveal="" style="text-align:center; margin-top:40px;">
+      <p style="font-size:13.5px; color:#897866; margin:0 0 18px; letter-spacing:.2px;">Cùng các hình thức khác: Coaching nhóm · Workshop &amp; Training · Chương trình phát triển đội ngũ kế thừa cho doanh nghiệp.</p>
+      <a href="#contact" style="display:inline-flex; align-items:center; padding:14px 30px; background:var(--accent,#A8392B); color:#FBF3E7; font-size:14px; font-weight:500; letter-spacing:.4px; border-radius:2px; text-decoration:none;">Trao đổi để thiết kế lộ trình riêng →</a>
+    </div>
+  </div>
+  </section>
+
+  <!-- BOOK -->
+  <section id="book" data-screen-label="Tác giả - Sách" style="max-width:1200px; margin:0 auto; padding:108px 32px; display:grid; grid-template-columns:.8fr 1.2fr; gap:64px; align-items:center;">
+    <div data-reveal="" style="position:relative; display:flex; justify-content:center;">
+      <img src="assets/book-cover-web.jpg" alt="Sách DÁM DẪN DẮT — Mai Lê" style="display:block; width:100%; max-width:440px; border-radius:6px; box-shadow:0 38px 84px -34px rgba(40,10,16,.62);">
+      <div style="position:absolute; right:-4px; bottom:22px; background:#4E1620; color:#F4E3C8; padding:14px 20px; border-radius:3px; box-shadow:0 18px 40px -16px rgba(40,10,16,.6); border:1px solid rgba(199,160,82,.45); text-align:center;">
+        <div style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:30px; font-weight:600; line-height:1; color:#E7C77E;">~2.000</div>
+        <div style="font-size:10px; letter-spacing:1.6px; margin-top:5px; text-transform:uppercase; color:#C7A988;">cuốn · trong 7 tháng</div>
+      </div>
+    </div>
+    <div data-reveal="">
+      <div style="font-size:11px; letter-spacing:3px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:500; margin-bottom:18px; display:flex; align-items:center; gap:12px;"><span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:15px; letter-spacing:0; display:var(--num-display,block);">07 —</span> Tác giả &amp; Sách</div>
+      <h2 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:clamp(34px,4.4vw,52px); line-height:1.04; letter-spacing:-.5px; margin:0 0 12px; color:#2A1714;">DÁM DẪN DẮT</h2>
+      <p style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:20px; color:var(--accent,#A8392B); margin:0 0 18px; line-height:1.35;">Khai mở tiềm năng lãnh đạo trong môi trường ngân hàng</p>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:26px;">
+        <span style="font-size:11.5px; letter-spacing:.6px; color:#6B5848; padding:6px 13px; border:1px solid rgba(42,23,20,.16); border-radius:40px;">NXB Lao Động · Mochi Books</span>
+        <span style="font-size:11.5px; letter-spacing:.6px; color:#A8392B; padding:6px 13px; border:1px solid rgba(168,57,43,.35); border-radius:40px;">Đang tái bản lần 2</span>
+      </div>
+      <div style="font-size:16px; line-height:1.85; color:#4A3F34; display:flex; flex-direction:column; gap:18px; max-width:560px;">
+        <p style="margin:0;">Cuốn sách đầu tay của tôi — nơi chắt lọc những bài học, vấp ngã và chiêm nghiệm sau gần bốn thập kỷ trong ngành tài chính – ngân hàng. Không phải một cẩm nang kỹ thuật, mà là những câu chuyện thật về cách một người lãnh đạo trưởng thành từ bên trong và <em>dám dẫn dắt</em>.</p>
+        <p style="margin:0;">Chỉ trong 7 tháng, gần 2.000 cuốn đã đến tay bạn đọc và cuốn sách đang được chuẩn bị tái bản lần thứ hai — một niềm tin mà tôi vô cùng trân trọng.</p>
+      </div>
+      <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-top:32px;">
+        <a href="https://mochibooks.com.vn/damdandat" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; padding:14px 30px; background:var(--accent,#A8392B); color:#FBF3E7; font-size:14px; font-weight:500; letter-spacing:.4px; border-radius:2px; text-decoration:none;">Đặt sách ngay →</a>
+        <span style="font-size:13px; color:#897866; font-style:italic;">Giao toàn quốc qua Mochi Books.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIVE68 PHILOSOPHY -->
+  <section style="background:#ECDDC4;">
+  <div data-screen-label="Triết lý G.I.V.E.68" style="max-width:1200px; margin:0 auto; padding:104px 32px;">
+    <div data-reveal="" style="text-align:center; max-width:760px; margin:0 auto 14px;">
+      <div style="font-size:11px; letter-spacing:3px; color:var(--accent,#A8392B); text-transform:uppercase; font-weight:500; margin-bottom:20px;"><span style="display:var(--num-display,inline);">08 — </span>Triết lý dẫn dắt · từ sách DÁM DẪN DẮT</div>
+      <h2 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:clamp(40px,5.4vw,68px); line-height:1; letter-spacing:.5px; margin:0 0 16px; color:#2A1714;">G.I.V.E.<span style="color:var(--accent,#A8392B);">68</span></h2>
+      <p style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:22px; color:#4A3F34; margin:0 auto; max-width:600px; line-height:1.4;">Xây yêu thương · Gặt thành tựu — người lãnh đạo dẫn dắt bằng trái tim.</p>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin:54px 0 24px;">
+      <sc-for list="{{ give }}" as="g" hint-placeholder-count="4">
+        <div data-reveal="" style="background:#FBF5EA; border:1px solid rgba(42,23,20,.1); border-radius:4px; padding:32px 26px; display:flex; flex-direction:column; min-height:240px;">
+          <div style="display:flex; align-items:baseline; gap:12px;">
+            <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:56px; font-weight:600; line-height:.8; color:var(--accent,#A8392B);">{{ g.letter }}</span>
+            <span style="width:26px; height:1px; background:#C7A052;"></span>
+          </div>
+          <div style="font-size:11px; letter-spacing:1.6px; color:#897866; text-transform:uppercase; font-weight:600; margin:20px 0 8px;">{{ g.en }}</div>
+          <h3 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:600; font-size:22px; margin:0 0 12px; color:#2A1714; line-height:1.2;">{{ g.vi }}</h3>
+          <p style="font-size:13.5px; line-height:1.65; color:#5A4D40; margin:0 0 auto;">{{ g.desc }}</p>
+          <div style="margin-top:18px; font-size:11px; letter-spacing:.4px; color:var(--accent,#A8392B); display:inline-flex; align-items:center; gap:7px;"><span style="width:5px;height:5px;border-radius:50%;background:#C7A052;"></span>{{ g.value }}</div>
+        </div>
+      </sc-for>
+    </div>
+    <div data-reveal="" style="background:radial-gradient(140% 120% at 50% 0%, #5A1A23, #3E1119); border-radius:4px; padding:40px 36px; display:grid; grid-template-columns:auto 1fr; gap:34px; align-items:center;">
+      <div style="text-align:center; border-right:1px solid rgba(199,160,82,.3); padding-right:34px;">
+        <div style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:64px; font-weight:600; line-height:.9; color:#E7C77E;">68</div>
+        <div style="font-size:10.5px; letter-spacing:2px; color:#C7A988; text-transform:uppercase; margin-top:6px;">La bàn hành động</div>
+      </div>
+      <div>
+        <h3 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:500; font-size:clamp(22px,2.6vw,30px); margin:0 0 10px; color:#FBEFDC; line-height:1.2;">Sáu Không &amp; Tám Có</h3>
+        <p style="font-size:15px; line-height:1.75; color:#CDB196; margin:0; max-width:620px;">La bàn hành động của nhà lãnh đạo – coach: sáu điều cần buông bỏ và tám điều cần gìn giữ để dẫn dắt con người một cách tỉnh thức, nhân văn và bền vững. Trọn vẹn trong chương cuối của cuốn sách.</p>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section id="voices" style="background:#4E1620; color:#ECD8BF;">
+  <div data-screen-label="Chứng thực" style="max-width:1200px; margin:0 auto; padding:104px 32px;">
+    <div data-reveal="" style="text-align:center; max-width:680px; margin:0 auto 56px;">
+      <div style="font-size:11px; letter-spacing:3px; color:#C7A052; text-transform:uppercase; font-weight:500; margin-bottom:18px;">Lời chứng thực</div>
+      
+    </div>
+    <h2 style="font-family: var(--display-font,'Cormorant Garamond'),serif; font-weight: 500; font-size: clamp(30px,3.8vw,46px); line-height: 1.12; letter-spacing: -.3px; text-wrap: balance; margin: 0; color: #FBEFDC; width: 1125px; height: 108px; text-align: center">Những người đã đồng hành cùng tôi</h2><div style="display:grid; grid-template-columns:repeat(2,1fr); gap:24px; align-items:start;">
+      <sc-for list="{{ testimonials }}" as="t" hint-placeholder-count="4">
+        <div data-reveal="" style="background:#5A1A23; border:1px solid rgba(199,160,82,.22); border-radius:4px; padding:34px 32px;">
+          <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:46px; color:#C7A052; line-height:0; display:inline-block; height:20px;">"</span>
+          <p style="font-size:15.5px; line-height:1.78; color:#EBD7C0; margin:24px 0 24px;">{{ t.quote }}</p>
+          <div style="border-top:1px solid rgba(199,160,82,.22); padding-top:18px;">
+            <div style="font-size:14.5px; font-weight:600; color:#FBEFDC; letter-spacing:.2px;">{{ t.name }}</div>
+            <div style="font-size:12.5px; color:#B89A7C; margin-top:4px; line-height:1.45;">{{ t.role }}</div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section data-screen-label="Quote cá nhân" style="max-width:1100px; margin:0 auto; padding:116px 32px;">
+    <div data-reveal="" style="text-align:center; max-width:840px; margin:0 auto 70px;">
+      <span style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:60px; color:#C7A052; line-height:0; display:inline-block; height:30px;">✦</span>
+      <p style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:500; font-size:clamp(28px,4vw,46px); line-height:1.25; letter-spacing:-.3px; color:#2A1714; margin:40px 0 0;">Gieo yêu thương · Truyền cảm hứng<br>Trao giá trị — và <span style="font-style:italic; color:var(--accent,#A8392B);">dẫn dắt bằng trái tim.</span></p>
+      <div style="font-size:12.5px; letter-spacing:2px; color:#897866; text-transform:uppercase; margin-top:22px;">— Trích sách Dám Dẫn Dắt</div>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:28px; max-width:920px; margin:0 auto;">
+      <sc-for list="{{ quotes }}" as="q" hint-placeholder-count="4">
+        <div data-reveal="" style="padding:28px 30px; border-left:2px solid var(--accent,#A8392B); background:#F6ECD8;">
+          <p style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-style:italic; font-size:21px; line-height:1.45; color:#3A241F; margin:0;">{{ q }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="contact" style="background:#3E1119;">
+  <div data-reveal="" data-screen-label="CTA cuối" style="max-width:900px; margin:0 auto; padding:118px 32px; text-align:center; color:#ECD8BF;">
+    <div style="font-size:11px; letter-spacing:3px; color:#C7A052; text-transform:uppercase; font-weight:500; margin-bottom:26px;">Kết nối cùng tôi</div>
+    <h2 style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-weight:500; font-size:clamp(32px,4.6vw,56px); line-height:1.12; letter-spacing:-.5px; margin:0 0 26px; color:#FBEFDC;">Hành trình lãnh đạo của bạn xứng đáng có một người<div>&nbsp;đồng hành thật sự.</div></h2>
+    <p style="font-size:17px; line-height:1.75; color:#CDB196; max-width:620px; margin:0 auto 14px;">Nếu bạn — hoặc tổ chức của bạn — đang tìm một người đồng hành đủ trải nghiệm và đủ thấu cảm cho hành trình coaching, mentoring và phát triển lãnh đạo, tôi rất sẵn lòng lắng nghe.</p>
+    <p style="font-size:14.5px; color:#B89A7C; margin:0 auto 40px; font-style:italic;">Buổi trao đổi đầu tiên là miễn phí — để chúng ta cùng hiểu nhau trước khi bắt đầu.</p>
+    <div style="display:flex; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap;">
+      <a href="tel:0912209369" style="display:inline-flex; align-items:center; padding:16px 34px; background:var(--accent,#A8392B); color:#FBF3E7; font-size:15px; font-weight:500; letter-spacing:.4px; border-radius:2px; text-decoration:none;">Đặt lịch trao đổi · 0912 209 369</a>
+      <a href="mailto:lthanhmai68@gmail.com" style="display:inline-flex; align-items:center; padding:16px 30px; color:#ECD8BF; font-size:15px; font-weight:500; letter-spacing:.3px; text-decoration:none; border:1px solid rgba(236,216,191,.35); border-radius:2px;">Gửi email cho tôi</a>
+    </div>
+  </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="background:#2E0D14; color:#A98E78;">
+    <div style="max-width:1200px; margin:0 auto; padding:48px 32px; display:flex; justify-content:space-between; align-items:center; gap:28px; flex-wrap:wrap;">
+      <div>
+        <div style="font-family:var(--display-font,'Cormorant Garamond'),serif; font-size:24px; font-weight:600; color:#ECD8BF; letter-spacing:.5px;">Lê Thanh Mai</div>
+        <div style="font-size:12px; letter-spacing:1.5px; margin-top:6px; text-transform:uppercase;">Coach Mai Lê · Executive Leadership Coach · Trainer · Author</div>
+      </div>
+      <div style="display:flex; gap:26px; font-size:13.5px;">
+        <a href="mailto:lthanhmai68@gmail.com" style="color:#CDB196; text-decoration:none;">lthanhmai68@gmail.com</a>
+        <a href="tel:0912209369" style="color:#CDB196; text-decoration:none;">0912 209 369</a>
+        <a href="https://www.facebook.com/mai.le.349395" target="_blank" rel="noopener" style="color:#CDB196; text-decoration:none;">Facebook</a>
+      </div>
+      <div style="font-size:12px; width:100%; text-align:center; padding-top:22px; border-top:1px solid rgba(236,216,191,.12); color:#876E5C;">© 2026 Lê Thanh Mai · Khai mở năng lực lãnh đạo toàn diện để tổ chức phát triển bền vững.</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;$preview&quot;: { &quot;width&quot;: 1200, &quot;height&quot;: 1700 },
+  &quot;accentColor&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;Đỏ gạch&quot;, &quot;Đỏ rượu&quot;, &quot;Cam đất&quot;, &quot;Nâu đồng&quot;], &quot;default&quot;: &quot;Đỏ gạch&quot;, &quot;tsType&quot;: &quot;string&quot; },
+  &quot;headingFont&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;Playfair Display&quot;, &quot;Cormorant Garamond&quot;, &quot;Lora&quot;], &quot;default&quot;: &quot;Playfair Display&quot;, &quot;tsType&quot;: &quot;string&quot; },
+  &quot;showValuesBand&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot; },
+  &quot;sectionNumbers&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot; }
+}">
+class Component extends DCLogic {
+  renderVals() {
+    const accentMap = { "Đỏ gạch": "#A8392B", "Đỏ rượu": "#7B2230", "Cam đất": "#B2603C", "Nâu đồng": "#9A7A47" };
+    const accent = accentMap[this.props.accentColor] ?? "#A8392B";
+    const numDisplay = (this.props.sectionNumbers ?? true) ? "block" : "none";
+    const fontMap = { "Playfair Display": "'Playfair Display'", "Cormorant Garamond": "'Cormorant Garamond'", "Lora": "'Lora'" };
+    const displayFont = fontMap[this.props.headingFont] ?? "'Playfair Display'";
+
+    const audiences = [
+      { num: "01", title: "Lãnh đạo cấp trung tài chính – ngân hàng", desc: "Những người gánh cả chỉ tiêu kinh doanh lẫn trách nhiệm phát triển con người." },
+      { num: "02", title: "Cán bộ quản lý", desc: "Những người vừa giỏi chuyên môn, vừa đang học cách dẫn dắt và truyền cảm hứng cho đội ngũ." },
+      { num: "03", title: "Nhân sự tiềm năng & đội ngũ kế thừa", desc: "Thế hệ kế cận mà tổ chức gửi gắm niềm tin cho tương lai." },
+      { num: "04", title: "Người chuyển giai đoạn sự nghiệp", desc: "Những người muốn dẫn dắt sâu sắc hơn và sống, làm việc có giá trị hơn." },
+      { num: "05", title: "Tổ chức & doanh nghiệp", desc: "Những đơn vị muốn xây dựng năng lực lãnh đạo và đội ngũ kế thừa bền vững." },
+    ];
+
+    const services = [
+      { num: "DỊCH VỤ 01", scope: "Cá nhân", title: "Coaching & Mentoring 1:1", desc: "Đồng hành sâu cùng từng nhà lãnh đạo trong những quyết định và chuyển hóa quan trọng nhất. Kết hợp khai vấn theo chuẩn ICF và mentoring từ hơn hai thập kỷ thực chiến để rút ngắn hành trình trưởng thành của bạn." },
+      { num: "DỊCH VỤ 02", scope: "Đội ngũ", title: "Training & Workshop", desc: "Các chương trình chuyên sâu về Self-Leadership, Coaching Skills và Leadership Development — thiết kế riêng cho cá nhân và đội ngũ, chạm đến cả tư duy lẫn cảm xúc để tạo thay đổi thật." },
+      { num: "DỊCH VỤ 03", scope: "Tổ chức", title: "Phát triển đội ngũ kế thừa", desc: "Đồng hành cùng doanh nghiệp thiết kế lộ trình bài bản để xây dựng năng lực lãnh đạo và đội ngũ kế cận — giúp tổ chức vững vàng chuyển giao thế hệ và phát triển bền vững." },
+    ];
+
+    const diffs = [
+      { num: "01", title: "Hơn hai thập kỷ lãnh đạo thực chiến tại VietinBank", desc: "Tôi đã trực tiếp xây dựng và dẫn dắt một chi nhánh từ con số không, và được vinh danh là lãnh đạo tiêu biểu của hệ thống." },
+      { num: "02", title: "Người phát triển nhiều thế hệ lãnh đạo kế cận", desc: "Nhiều cán bộ đã trưởng thành, đảm nhận vai trò quản lý và lãnh đạo cấp trung dưới sự dẫn dắt của tôi." },
+      { num: "03", title: "Chuẩn quốc tế kết hợp trải nghiệm bản địa", desc: "Là ICF Certified Coach, tôi kết hợp phương pháp quốc tế với hiểu biết thực tế về tổ chức Việt Nam." },
+      { num: "04", title: "Coaching, mentoring, training & storytelling", desc: "Mỗi hành trình được thiết kế linh hoạt theo tỷ lệ phù hợp, chạm đến cả tư duy lẫn cảm xúc." },
+      { num: "05", title: "Đồng hành bằng thấu cảm và yêu thương", desc: "Tôi tin con người chỉ chuyển hóa thật khi được lắng nghe, thấu hiểu và trao giá trị một cách chân thành." },
+    ];
+
+    const steps = [
+      { num: "1", title: "Rõ mình", desc: "Thấu hiểu giá trị, điểm mạnh và vùng cần phát triển của chính mình." },
+      { num: "2", title: "Hiểu người", desc: "Đọc được con người, cảm xúc và động lực phía sau mỗi hành vi." },
+      { num: "3", title: "Nâng năng lực", desc: "Phát triển tư duy và kỹ năng lãnh đạo phù hợp với vai trò." },
+      { num: "4", title: "Hành động bền", desc: "Biến nhận thức thành thói quen và kết quả ổn định theo thời gian." },
+      { num: "5", title: "Dẫn dắt hiệu quả", desc: "Lan tỏa ảnh hưởng tích cực và phát triển những người quanh mình." },
+    ];
+
+    const phases = [
+      {
+        label: "Phần 01 · Khai mở",
+        title: "Khai mở bản thân",
+        sub: "Hiểu mình · Làm chủ mình",
+        modules: ["Xây dựng nền tảng lãnh đạo cá nhân", "Thấu hiểu giá trị cốt lõi và động lực", "Làm chủ cảm xúc và áp lực", "Xây dựng bản lĩnh và sự tự tin"],
+      },
+      {
+        label: "Phần 02 · Dẫn dắt",
+        title: "Dẫn dắt đội ngũ",
+        sub: "Phát triển con người · Nâng cao hiệu suất",
+        modules: ["Giao tiếp tạo niềm tin và ảnh hưởng", "Coaching trong quản lý và phát triển người", "Trao quyền và phát triển nhân tài", "Xây dựng đội ngũ gắn kết, hiệu suất cao"],
+      },
+      {
+        label: "Phần 03 · Kiến tạo",
+        title: "Kiến tạo tổ chức",
+        sub: "Tư duy chiến lược · Phát triển bền vững",
+        modules: ["Tư duy chiến lược và nhìn hệ thống", "Dẫn dắt sự thay đổi và đổi mới", "Xây dựng văn hóa và hiệu suất tổ chức", "Phát triển tổ chức và đội ngũ kế cận"],
+      },
+    ];
+
+    const testimonials = [
+      { quote: "Coaching không nằm ở việc cho câu trả lời, mà ở khả năng giúp người khác tự khám phá chính mình. Hành trình của chị Mai Lê là minh chứng sống động cho sự chuyển hóa từ nhà lãnh đạo – quản lý sang nhà lãnh đạo – khai vấn: thực hành nghệ thuật đặt câu hỏi, lắng nghe và khai mở tiềm năng bằng chính cuộc đời mình.", name: "Thầy Trần Tiến Công", role: "Master Coach · Nhà sáng lập Vietnam Coaching Institute" },
+      { quote: "Với tôi, chị Mai Lê không chỉ là một lãnh đạo tiêu biểu của VietinBank, mà còn là nguồn cảm hứng về nghệ thuật phát triển con người.", name: "Bà Đào Tuyết Mai", role: "Giám đốc Trường Đào tạo và Phát triển Nguồn nhân lực VietinBank" },
+      { quote: "Chiếc ghế Giám đốc Chi nhánh luôn 'nóng', đặc biệt với một người trẻ. Những ngày đầu trên hành trình ấy, tôi may mắn được chị Mai Lê trực tiếp mentoring và đồng hành. Chị không chỉ cố vấn cách làm, mà còn khơi gợi cách nghĩ. Từ chị, tôi học được rằng: lãnh đạo là dẫn dắt bằng sự chân thành.", name: "Anh Nguyễn Anh Tuấn", role: "Giám đốc VietinBank Tuyên Quang" },
+      { quote: "Không chỉ là một người coach với hơn 20 năm kinh nghiệm, chị Mai còn là người thấu cảm, truyền cảm hứng và luôn trao giá trị với tất cả tâm huyết, yêu thương. Qua từng buổi coaching, chị giúp tôi nhìn sâu vào bản thân và khai phá những tiềm năng mà trước đây tôi chưa từng chạm tới.", name: "Chị Đỗ Thị Hòa", role: "Trưởng phòng Giao dịch Phú Thịnh · Thành viên Top 500" },
+    ];
+
+    const quotes = [
+      "Tôi không lãnh đạo bằng quyền lực – tôi dẫn dắt bằng niềm tin.",
+      "Hành trình lãnh đạo vĩ đại nhất luôn bắt đầu từ sự tự khám phá.",
+      "Lãnh đạo với tư duy coach là đỉnh cao của sự trao quyền.",
+      "Di sản lãnh đạo không nằm trên tường, mà ở trong trái tim những người ở lại.",
+    ];
+
+    const give = [
+      { letter: "G", en: "Grow Continuously", vi: "Phát triển liên tục", desc: "Học hỏi không ngừng để không bị bỏ lại phía sau — và để dẫn dắt bằng sự trưởng thành.", value: "Học tập suốt đời" },
+      { letter: "I", en: "Inspire Others", vi: "Truyền cảm hứng", desc: "Nghệ thuật thắp lửa cho đội ngũ, khơi dậy động lực và niềm tin từ bên trong mỗi người.", value: "Truyền cảm hứng" },
+      { letter: "V", en: "Value People", vi: "Trân trọng con người", desc: "Lắng nghe, thấu hiểu và nâng đỡ con người — đặt con người vào trung tâm mọi quyết định.", value: "Yêu thương" },
+      { letter: "E", en: "Elevate Others", vi: "Nâng tầm người khác", desc: "Trao quyền và kiến tạo giá trị, giúp người khác vươn lên và toả sáng theo cách của họ.", value: "Trao giá trị" },
+    ];
+
+    return {
+      accent, numDisplay, displayFont,
+      showValuesBand: this.props.showValuesBand ?? true,
+      audiences, services, diffs, steps, phases, quotes, give, testimonials,
+    };
+  }
+
+  componentDidMount() {
+    if (!('IntersectionObserver' in window)) return;
+    const root = document.querySelector('[data-root]') || document;
+    const els = [...root.querySelectorAll('[data-reveal]')];
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'none'; io.unobserve(e.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+    requestAnimationFrame(() => {
+      els.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        const onscreen = r.top < window.innerHeight && r.bottom > 0;
+        el.style.transition = 'opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1)';
+        if (onscreen) return;
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        io.observe(el);
+      });
+    });
+  }
+}
+</script>
+</body>
+</html>
